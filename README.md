@@ -514,3 +514,135 @@ SELECT
 FROM ProductSales
 
 ORDER BY TotalSales DESC;
+
+
+# 16. Final Business Questions
+
+This project answers:
+
+Business Question
+
+SQL Technique
+
+What are total sales?
+
+SUM()
+
+Which products sell the most?
+
+JOIN, GROUP BY, SUM()
+
+Which categories generate the most revenue?
+
+Multiple JOINs
+
+Which countries generate the most sales?
+
+JOIN, GROUP BY
+
+Who are the top customers?
+
+Aggregation + TOP
+
+Which employees generate the most sales?
+
+Multiple JOINs
+
+What is the monthly sales trend?
+
+YEAR(), MONTH(), GROUP BY
+
+What percentage of orders are late?
+
+CASE, SUM(), COUNT()
+
+Which products are above average price?
+
+Subquery
+
+
+# 17 Skills Demonstrated
+
+# SQL Fundamentals
+
+SELECT
+
+WHERE
+
+ORDER BY
+
+DISTINCT
+
+TOP
+
+COUNT
+
+SUM
+
+AVG
+
+CAST
+
+# SQL Aggregation
+
+GROUP BY
+
+HAVING
+
+Aggregate functions
+
+KPI calculations
+
+# SQL Joins
+
+INNER JOIN
+
+Multiple-table joins
+
+Relational data analysis
+
+# Conditional Logic
+
+CASE
+
+Conditional calculations
+
+
+# Advanced SQL
+
+Subqueries
+
+Common Table Expressions (CTEs)
+
+
+# Data Analysis
+
+Revenue analysis
+
+Product performance
+
+Category performance
+
+Customer analysis
+
+Employee performance
+
+Sales trends
+
+Shipping performance
+
+Late-delivery analysis
+
+# 18. Tools
+
+MYSQL
+
+GitHub
+
+Northwind-style relational dataset
+
+# 19. Project Outcome
+
+The project demonstrates how SQL can be used to transform relational business data into meaningful business insights.
+
+The analysis combines data from customers, orders, products, categories, employees and shippers to evaluate sales performance and operational KPIs.
